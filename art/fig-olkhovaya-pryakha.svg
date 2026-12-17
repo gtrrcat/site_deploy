@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#151d17"/>
+  <path d="M34 220V32M286 220V32" stroke="#8c7658" stroke-width="12" opacity=".65"/>
+  <path d="M34 94Q160 120 286 94M34 132Q160 158 286 132" fill="none" stroke="#8fbd8e" stroke-width="2"/>
+  <path d="M124 211L139 101L160 78L181 101L196 211Z" fill="#29402d" stroke="#9ac89a" stroke-width="3"/>
+  <circle cx="160" cy="65" r="20" fill="#b7a88b" stroke="#d9c89f" stroke-width="2"/>
+  <path d="M144 64Q160 41 176 64" fill="none" stroke="#334b35" stroke-width="8"/>
+  <path d="M122 130L78 164M198 130L242 164" stroke="#a1c99a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M94 164Q160 145 226 164" fill="none" stroke="#d5d6b0" stroke-width="3" stroke-dasharray="6 5"/>
+  <path d="M160 100L181 122L160 144L139 122Z" fill="#c49b4d" stroke="#f0d28a" stroke-width="2"/>
+  <circle cx="160" cy="122" r="5" fill="#f9e7b4"/>
+  <path d="M40 220Q75 196 104 220M216 220Q245 196 280 220" fill="none" stroke="#658d67" stroke-width="5"/>
+  <circle cx="76" cy="86" r="4" fill="#e2c77b"/><circle cx="246" cy="76" r="4" fill="#e2c77b"/>
+</svg>
